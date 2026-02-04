@@ -1,0 +1,8 @@
+
+{
+  "name": "EyeControl - Precision Accessibility",
+  "description": "A high-precision neural tracking accessibility application designed for touchless device interaction through eye-control overlays and smart shortcuts.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
