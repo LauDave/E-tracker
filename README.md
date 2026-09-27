@@ -1,10 +1,10 @@
 # E-tracker
 
-E-tracker is an Android accessibility prototype for gaze-assisted interaction. It uses the front camera, MediaPipe face landmarks, TensorFlow Lite gaze models, and Android Accessibility APIs to show floating controls, track the user's gaze, snap to clickable targets, and trigger actions after a configurable dwell time.
+E-tracker is an Android application designed for physical disabilities, with limited hand mobility to have gaze-assisted interaction with their devices. It harnesses the front camera, MediaPipe face landmarks, TensorFlow Lite gaze models, and Android Accessibility APIs to show floating controls, track the user's gaze, snap to clickable targets, and trigger actions after a configurable dwell time.
 
 ## Features
 
-- Accessibility-service based interaction with clickable screen content.
+- Accessibility-service-based interaction with clickable screen content.
 - Floating directional page-turn controls.
 - Front-camera gaze tracking with a visible red cursor.
 - Gaze calibration flow with saved correction data.
